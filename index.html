@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Question</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Nunito:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="floating-bg" id="floatingBg">
+        <!-- Floating hearts and flowers will be added by JS -->
+    </div>
+
+    <div class="scene">
+        <div class="card" id="card" style="text-align: center;">
+            <div class="card-front">
+                <!-- Floral Border Overlay -->
+                <img src="assets/Images/Border.png" alt="Floral Border" class="card-border-overlay">
+                <div class="front-text">
+                    <h1>For You</h1>
+                    <p>Click to open</p>
+                </div>
+            </div>
+            <div class="card-inside">
+                <div class="origami-container" id="origami">
+                    <div class="origami-flap left"></div>
+                    <div class="origami-flap right"></div>
+                    <div class="origami-flap top"></div>
+                    <div class="origami-flap bottom"></div>
+                    <div class="letter-content">
+                        <p>My Dearest,</p>
+                        <p>Every moment with you is magic.</p>
+                        <h2>Will you be my Valentine?</h2>
+                        <div class="actions">
+                            <button id="btnYes">Yes, I will! 💖</button>
+                            <button id="btnNo">No... 💔</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3D Pop-up Success Card Container -->
+    <!-- Book-Style Success Card Container -->
+    <div class="popup-overlay" id="successOverlay">
+        <div class="book-scene">
+            <div class="book-card">
+                <!-- Left Page: Letter -->
+                <div class="book-page left-page">
+                    <div class="page-content">
+                        <div class="popup-message">
+                            <h2>My Dearest,</h2>
+                            <p>You've made me the happiest person!</p>
+                            <p>Every day with you is a gift, and I can't wait to share forever with you.</p>
+                            <p class="final-sig">Forever Yours ❤️</p>
+                        </div>
+                        <div class="side-decor-container">
+                            <img src="assets/side-decor.png" alt="" class="decor-img">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Page: Bouquet -->
+                <div class="book-page right-page">
+                    <div class="page-content">
+                        <div class="bouquet-container-full">
+                            <img src="assets/Images/Bouquet.png" alt="Beautiful Bouquet" class="bouquet-full-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- "Too Late" Romantic Twist Card -->
+    <div class="popup-overlay" id="tooLateOverlay">
+        <div class="book-scene">
+            <div class="romance-card">
+                <div class="romance-content">
+                    <h2 class="playful-title">Too Late! 💕</h2>
+                    <p class="romance-text">You're already mine...</p>
+                    <p class="romance-text">From the moment our eyes met,</p>
+                    <p class="romance-text">My heart chose you.</p>
+                    <p class="romance-text final-romance">There's no escaping this love! ❤️</p>
+                    <button id="btnAccept" class="accept-btn">I accept my fate 💖</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
