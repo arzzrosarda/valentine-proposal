@@ -634,30 +634,44 @@ body {
     .book-card {
         width: 90vw;
         max-width: 350px;
-        height: 400px;
+        height: 500px;
+        /* Increased height significantly */
     }
 
     .book-page {
         width: 50%;
     }
 
+    .page-content {
+        padding: 10px;
+        /* Reduced padding */
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
     .popup-message h2 {
-        font-size: 2rem;
+        font-size: 1.4rem;
+        /* Reduced */
+        margin-bottom: 8px;
     }
 
     .popup-message p {
-        font-size: 1.1rem;
+        font-size: 0.8rem;
+        /* Significantly reduced */
+        line-height: 1.25;
+        margin-bottom: 6px;
     }
 
     .final-sig {
-        font-size: 1.2rem;
+        font-size: 0.9rem;
+        margin-top: 10px;
     }
 
     .bouquet-full-img {
-        width: 120%;
-        /* Reduced from 150% for mobile */
-        max-height: 250px;
-        /* Limit height to fit screen */
+        width: 140%;
+        /* Slightly increased overlap */
+        max-height: 280px;
     }
 
     /* Romance "Too Late" Card - Mobile */
@@ -674,21 +688,21 @@ body {
     }
 
     .playful-title {
-        font-size: 3rem;
+        font-size: 2.5rem;
         margin-bottom: 20px;
     }
 
     .romance-text {
-        font-size: 1.2rem;
+        font-size: 1.1rem;
     }
 
     .final-romance {
-        font-size: 1.4rem;
+        font-size: 1.3rem;
     }
 
     .accept-btn {
         padding: 12px 24px;
-        font-size: 1.1rem;
+        font-size: 1rem;
     }
 
     /* Reduce border image overlay size */
@@ -722,26 +736,32 @@ body {
     }
 
     .book-card {
-        height: 350px;
+        height: 480px;
+        /* Taller for mobile */
     }
 
     .popup-message h2 {
-        font-size: 1.8rem;
+        font-size: 1.3rem;
     }
 
     .popup-message p {
-        font-size: 1rem;
+        font-size: 0.75rem;
+        /* Small enough to fit */
+    }
+
+    .final-sig {
+        font-size: 0.85rem;
     }
 
     .playful-title {
-        font-size: 2.5rem;
+        font-size: 2.2rem;
     }
 
     .romance-text {
-        font-size: 1.1rem;
+        font-size: 1rem;
     }
 
     .final-romance {
-        font-size: 1.3rem;
+        font-size: 1.2rem;
     }
 }
