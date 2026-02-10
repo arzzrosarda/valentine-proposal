@@ -469,6 +469,8 @@ body {
     border-left: none;
     /* Spine */
     background: radial-gradient(circle at left, #fff 0%, #fff0f5 100%);
+    overflow: visible;
+    /* Allow bouquet to overflow card edges */
 }
 
 .popup-overlay.visible .left-page {
@@ -515,20 +517,20 @@ body {
 
 .popup-message h2 {
     font-family: 'Dancing Script', cursive;
-    font-size: 3rem;
+    font-size: 2.2rem;
     margin-bottom: 20px;
     color: var(--secondary-color);
 }
 
 .popup-message p {
-    font-size: 1.4rem;
-    line-height: 1.6;
+    font-size: 1.1rem;
+    line-height: 1.5;
     margin-bottom: 15px;
 }
 
 .final-sig {
     font-weight: bold;
-    font-size: 1.5rem;
+    font-size: 1.3rem;
     margin-top: 30px;
     font-family: 'Dancing Script', cursive;
 }
@@ -551,8 +553,11 @@ body {
 }
 
 .bouquet-full-img {
-    max-width: 100%;
-    max-height: 100%;
+    width: 150%;
+    /* Enlarge to 150% to overlap card edges */
+    height: auto;
+    max-width: none;
+    /* Remove max-width constraint */
     object-fit: contain;
     filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.2));
 }
@@ -649,7 +654,10 @@ body {
     }
 
     .bouquet-full-img {
-        max-height: 280px;
+        width: 120%;
+        /* Reduced from 150% for mobile */
+        max-height: 250px;
+        /* Limit height to fit screen */
     }
 
     /* Romance "Too Late" Card - Mobile */
